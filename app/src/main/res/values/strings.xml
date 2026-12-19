@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SH Launcher</string>
+    <string name="new_entry">新建快捷方式</string>
+    <string name="edit_entry">编辑快捷方式</string>
+    <string name="search_hint">搜索备注 / 文件名 / 路径</string>
+    <string name="empty_title">还没有快捷方式</string>
+    <string name="empty_desc">点右上角 + 添加一个脚本，之后一键启动</string>
+    <string name="backup">备份 / 恢复</string>
+    <string name="sort_mode">调整顺序</string>
+    <string name="sort_done">完成</string>
+    <string name="run_now">运行</string>
+    <string name="saved_toast">已保存</string>
+    <string name="deleted_toast">已删除</string>
+    <string name="import_done">导入完成</string>
+    <string name="import_failed">导入失败：文件格式不对</string>
+    <string name="export_done">备份已导出</string>
+</resources>
